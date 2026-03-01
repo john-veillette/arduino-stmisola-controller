@@ -18,7 +18,7 @@ def find_arduino_port():
 
 class PulseGenerator:
 	'''
-	Controller for generating one-off contant voltage pulses using 
+	Controller for generating voltage pulse trains using 
 	an Arduino with a MCP4725 breakout board.
 
 	Notes
@@ -69,8 +69,8 @@ class PulseGenerator:
 
 	def pulse(self, voltage):
 		'''
-		Arduino will generate a single pulse of specified voltage.
-		Duration of pulse is specified in arduino code.
+		Arduino will generate a pulse train of specified voltage.
+		Duration and timing of pulses are specified in arduino code.
 		'''
 		# check if possible 
 		assert(voltage > 0)
